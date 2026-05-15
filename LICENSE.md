@@ -1,4 +1,4 @@
-# 
+# custom Token Sniper for geckoterminal sniper bot | blockchain-scanning & contract-verification offers the most advanced geckoterminal sniper bot, with blockchain-scanning and
 
 
 
